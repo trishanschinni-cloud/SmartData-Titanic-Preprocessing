@@ -1,0 +1,71 @@
+SMARTDATA - FINAL DATA QUALITY REPORT
+==================================================
+
+1. ORIGINAL DATASET
+Rows: 891
+Columns: 12
+Missing Values: 866
+Duplicate Rows: 0
+
+2. CLEANED DATASET
+Rows: 891
+Columns: 11
+Missing Values: 0
+Duplicate Rows: 0
+
+3. OUTLIER-FREE DATASET
+Rows: 718
+Columns: 13
+Records Removed: 173
+
+4. FEATURE-ENGINEERED DATASET
+Rows: 718
+Columns: 16
+New Features: FamilySize, IsAlone, FamilyCategory
+
+5. STANDARD SCALED DATASET
+Rows: 718
+Columns: 16
+
+6. MIN-MAX SCALED DATASET
+Rows: 718
+Columns: 16
+
+7. DATA QUALITY IMPROVEMENT
+Missing Values Handled: 866
+Total Records Removed During Outlier Filtering: 173
+Final Records Retained: 718
+Final Features: 16
+
+8. ORIGINAL MISSING VALUES BY COLUMN
+PassengerId      0
+Survived         0
+Pclass           0
+Name             0
+Sex              0
+Age            177
+SibSp            0
+Parch            0
+Ticket           0
+Fare             0
+Cabin          687
+Embarked         2
+dtype: int64
+
+9. FINAL DATASET NUMERICAL STATISTICS
+        PassengerId    Survived      Pclass  ...  FamilySize     IsAlone  FamilyCategory
+count    718.000000  718.000000  718.000000  ...  718.000000  718.000000             718
+unique          NaN         NaN         NaN  ...         NaN         NaN               3
+top             NaN         NaN         NaN  ...         NaN         NaN           Alone
+freq            NaN         NaN         NaN  ...         NaN         NaN             473
+mean     447.883008    0.334262    2.512535  ...    1.731198    0.658774             NaN
+std      259.549777    0.472061    0.715818  ...    1.368668    0.474451             NaN
+min        1.000000    0.000000    1.000000  ...    1.000000    0.000000             NaN
+25%      220.250000    0.000000    2.000000  ...    1.000000    0.000000             NaN
+50%      447.500000    0.000000    3.000000  ...    1.000000    1.000000             NaN
+75%      673.500000    1.000000    3.000000  ...    2.000000    1.000000             NaN
+max      891.000000    1.000000    3.000000  ...    8.000000    1.000000             NaN
+
+[11 rows x 16 columns]
+
+FINAL DATA QUALITY REPORT GENERATED SUCCESSFULLY!
