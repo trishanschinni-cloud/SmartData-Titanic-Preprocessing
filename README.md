@@ -5,6 +5,7 @@ SmartData is a Python-based data cleaning and preprocessing project developed us
 
 The project focuses on improving data quality through missing value handling, categorical encoding, outlier removal, feature engineering, and feature scaling.
 
+
 ## Objectives
 - Identify and handle missing values.
 - Detect and remove duplicate records.
@@ -129,3 +130,33 @@ The SmartData project demonstrates a complete data preprocessing workflow using 
 ## Developed By
 **Trisha N S**  
 B.Tech – Computer Science and Engineering (AI & ML)
+
+## Interactive Dashboard
+
+An interactive dashboard developed using Streamlit and Plotly to visualize the Titanic data preprocessing results.
+
+### Dashboard Features
+- Dataset Overview
+- Data Quality Analysis
+- Outlier Analysis
+- Feature Analysis
+- Data Explorer
+- Pipeline Summary
+
+### Run the Dashboard
+
+Install the dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Start the dashboard:
+
+```bash
+streamlit run app.py
+```
+
+The dashboard opens locally in your web browser at `http://localhost:8501`.
+
+**Technology:** Python, Streamlit, Pandas, Plotly.
