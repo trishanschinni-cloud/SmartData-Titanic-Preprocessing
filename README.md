@@ -1,5 +1,11 @@
 # SmartData – Intelligent Data Cleaning and Preprocessing Pipeline
 
+## 🚀 Live Dashboard
+
+Explore the interactive SmartData dashboard:
+
+**[Click here to view the Live Dashboard](https://smartdata-titanic-preprocessing-aedxgidvkykdwcl2r46xjg.streamlit.app/)**
+
 ## Project Overview
 SmartData is a Python-based data cleaning and preprocessing project developed using the Titanic dataset. It transforms raw data into a clean, structured, and analysis-ready dataset by applying different preprocessing techniques.
 
